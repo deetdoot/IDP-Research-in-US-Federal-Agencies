@@ -1,0 +1,25 @@
+source_row,agency,use_case_name,development_stage,tier,HI_justification
+2011,HHS,FOIA REDACTION (FRED) TOOL,Deployed,T4,"FRED should not be considered a high-impact AI use case because:
+a.	It operates as a recommendation system only, with mandatory human review and approval required for all outputs.
+b.	No automated decisions are made - humans retain full control over all redaction decisions.
+c.	It serves as an assistive tool to improve efficiency while maintaining human oversight and accountability for all FOIA compliance decisions."
+2941,TREAS,AI Contract Document Toolbox,Deployed,T4,"AI Contract Document Toolbox drafts procurement narratives, supports vendor evaluations, and aids source selection. It offers recommendations but does not approve contracts. Final decisions are made by agency officials using multiple information sources."
+3088,USDA,Dam Inspection Report Document Processing,Deployed,T4,"The AI is used for information extraction that informs dam portfolio decisions. However, the principal basis for decisions is made by humans for the repairs, and is vetted through aerial imagery analysis, the Oklahoma Conservation Commission, and associated dam sponsors."
+90,DHS,CISAChat,Deployed,T3,
+108,DHS,Technical Resource for Mitigation Programs,Pilot,T3,
+566,DOE,PDF Analyzer,Deployed,T3,Does not meet the requirements defined by OMB.
+856,DOI,Office of Grants Management (PGM) Grants Utility Tool,Deployed,T3,
+1071,DOJ,Mark43 Public Safety Records,Deployed,T3,"Does not produce an output that serves as a principal basis for decisions or actions with legal, material, binding, or significant effect on any of the individuals or entities identified in OMB-25-21."
+1670,FRB,Document Summarization Statistics,Deployed,T3,
+1986,HHS,"CDEROne Analytics (merged, 7 rows)",Deployed,T3,
+2014,HHS,CoreDF,Pilot,T3,
+2143,HHS,MirBot,Pilot,T3,
+2824,SSA,Intelligent Medical Language Analysis Generation (IMAGEN),Deployed,T3,
+2868,STATE,Electronic Health Record AI Enhancements,Deployed,T3,
+2935,TREAS,DATA Act Bot for Procurement Data Matching,Deployed,T3,The output is not presumed to be high-impact and is not used as the principal basis for significant decisions/actions
+3180,USDA,Policy Analysis,Deployed,T3,
+3246,VA,Automated Claims Processing,Deployed,T3,
+3341,VA,Master Claims Assistance Tool (M-CAT),Pilot,T3,
+3344,VA,Automated Decision Support,Deployed,T3,
+3345,VA,Mail Automation Services,Deployed,T3,
+3435,VA,Patient Care Services Integration Platform (PCSIP),Pilot,T3,

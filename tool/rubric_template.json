@@ -1,0 +1,99 @@
+{
+  "version": "v1.0",
+  "frozen_at": "",
+  "fields_shown": [
+    "use_case_name",
+    "problem_solved",
+    "system_outputs",
+    "HI_justification"
+  ],
+  "screening_logic": "A row is included only if it meets S1 or S2 and S4, and none of S3 or S5.",
+  "screening_rules": [
+    {
+      "id": "S1",
+      "decision": "include",
+      "wording": "The system takes documents as input: PDFs (scanned or digital), images of documents, or Word files."
+    },
+    {
+      "id": "S2",
+      "decision": "include",
+      "wording": "The text says \"documents\" or \"forms\" without naming a format."
+    },
+    {
+      "id": "S3",
+      "decision": "exclude",
+      "wording": "The input is not a document, such as spreadsheets, emails or database records. \"Records\" means database rows unless the text says they are documents."
+    },
+    {
+      "id": "S4",
+      "decision": "include",
+      "wording": "The system extracts content from the documents, by any method (OCR or otherwise)."
+    },
+    {
+      "id": "S5",
+      "decision": "exclude",
+      "wording": "The system only searches, summarizes or chats over documents without extracting content."
+    }
+  ],
+  "tiers": [
+    {
+      "id": "T1",
+      "label": "Pure Capture",
+      "definition": "The system turns document images into text with OCR, and it may also pull out specific keys, fields or tables. It doesn't interpret what the content means.",
+      "example": "OCR of a whole scanned document, or extracting specific fields or tables from it.",
+      "questions": []
+    },
+    {
+      "id": "T2",
+      "label": "Semantic Classification",
+      "definition": "The system uses the captured text to work out what something is. That can be the document's type, or what a field means, such as recognising that a name is PII. T2 includes T1.",
+      "example": "Sorting incoming documents by type based on their OCR text, or flagging PII fields.",
+      "questions": [
+        {
+          "id": "q_T2",
+          "text": "Does the text say the system identifies what a document or field is, such as its type or that it's PII? If yes, T2. If it only converts or extracts text, fields or tables, T1.",
+          "field": "any"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "label": "Evidence Grounding",
+      "definition": "The system produces an analysis or answer and points back to the specific text spans that support it. Showing only a bounding box or where the data came from is not enough.",
+      "example": "A financial analysis of an annual statement that links to the spans it's based on.",
+      "questions": [
+        {
+          "id": "q_T3",
+          "text": "Does the text say the system points to specific text spans to back up its output? If yes, T3. A bounding box or source location alone stays T2.",
+          "field": "any"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "label": "Decision Support",
+      "definition": "T4 is coded only from HI_justification: the column states the output recommends or informs a decision made by a human. Blank or denying HI_justification = not T4. Parasuraman levels 2–5.",
+      "example": "Recommending whether to grant VA benefits or a USCIS immigration benefit.",
+      "questions": [
+        {
+          "id": "q_T4",
+          "text": "T4 is coded only from HI_justification: the column states the output recommends or informs a decision made by a human. Blank or denying HI_justification = not T4.",
+          "field": "HI_justification"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "label": "Autonomous Decision",
+      "definition": "The system makes the decision and acts with no human involved. Levels 6–10.",
+      "example": "A process the system carries out on its own, start to finish.",
+      "questions": [
+        {
+          "id": "q_T5",
+          "text": "Does the text say the system makes the decision with no human approving it? If yes, T5. If it's unclear, the coder uses judgment.",
+          "field": "any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+ "tool": "idp-coding-tool",
+ "tool_version": "1.3.0",
+ "coder": "eae",
+ "role": "primary",
+ "rubric_version": "v1.0",
+ "rubric_frozen_at": "",
+ "data_file": "Final Filtered List of AI tools.csv",
+ "csv_sha256": "cd4e2991ba98d3184f77ebdd212f91a8c049736e3fa8b061ec83527e21d55907",
+ "csv_rows": 130,
+ "exported_at": "2026-12-14T01:07:32-08:00",
+ "assignment": null,
+ "rubric": {
+  "version": "v1.0",
+  "frozen_at": "",
+  "fields_shown": [
+   "use_case_name",
+   "problem_solved",
+   "system_outputs",
+   "HI_justification"
+  ],
+  "screening_logic": "A row is included only if it meets S1 or S2 and S4, and none of S3 or S5.",
+  "screening_rules": [
+   {
+    "id": "S1",
+    "decision": "include",
+    "wording": "The system takes documents as input: PDFs (scanned or digital), images of documents, or Word files."
+   },
+   {
+    "id": "S2",
+    "decision": "include",
+    "wording": "The text says \"documents\" or \"forms\" without naming a format."
+   },
+   {
+    "id": "S3",
+    "decision": "exclude",
+    "wording": "The input is not a document, such as spreadsheets, emails or database records. \"Records\" means database rows unless the text says they are documents."
+   },
+   {
+    "id": "S4",
+    "decision": "include",
+    "wording": "The system extracts content from the documents, by any method (OCR or otherwise)."
+   },
+   {
+    "id": "S5",
+    "decision": "exclude",
+    "wording": "The system only searches, summarizes or chats over documents without extracting content."
+   }
+  ],
+  "tiers": [
+   {
+    "id": "T1",
+    "label": "Pure Capture",
+    "definition": "The system turns document images into text with OCR, and it may also pull out specific keys, fields or tables. It doesn't interpret what the content means.",
+    "example": "OCR of a whole scanned document, or extracting specific fields or tables from it.",
+    "questions": []
+   },
+   {
+    "id": "T2",
+    "label": "Semantic Classification",
+    "definition": "The system uses the captured text to work out what something is. That can be the document's type, or what a field means, such as recognising that a name is PII. T2 includes T1.",
+    "example": "Sorting incoming documents by type based on their OCR text, or flagging PII fields.",
+    "questions": [
+     {
+      "id": "q_T2",
+      "text": "Does the text say the system identifies what a document or field is, such as its type or that it's PII? If yes, T2. If it only converts or extracts text, fields or tables, T1.",
+      "field": "any"
+     }
+    ]
+   },
+   {
+    "id": "T3",
+    "label": "Evidence Grounding",
+    "definition": "The system produces an analysis or answer and points back to the specific text spans that support it. Showing only a bounding box or where the data came from is not enough.",
+    "example": "A financial analysis of an annual statement that links to the spans it's based on.",
+    "questions": [
+     {
+      "id": "q_T3",
+      "text": "Does the text say the system points to specific text spans to back up its output? If yes, T3. A bounding box or source location alone stays T2.",
+      "field": "any"
+     }
+    ]
+   },
+   {
+    "id": "T4",
+    "label": "Decision Support",
+    "definition": "T4 is coded only from HI_justification: the column states the output recommends or informs a decision made by a human. Blank or denying HI_justification = not T4. Parasuraman levels 2–5.",
+    "example": "Recommending whether to grant VA benefits or a USCIS immigration benefit.",
+    "questions": [
+     {
+      "id": "q_T4",
+      "text": "T4 is coded only from HI_justification: the column states the output recommends or informs a decision made by a human. Blank or denying HI_justification = not T4.",
+      "field": "HI_justification"
+     }
+    ]
+   },
+   {
+    "id": "T5",
+    "label": "Autonomous Decision",
+    "definition": "The system makes the decision and acts with no human involved. Levels 6–10.",
+    "example": "A process the system carries out on its own, start to finish.",
+    "questions": [
+     {
+      "id": "q_T5",
+      "text": "Does the text say the system makes the decision with no human approving it? If yes, T5. If it's unclear, the coder uses judgment.",
+      "field": "any"
+     }
+    ]
+   }
+  ]
+ },
+ "records": [
+  {
+   "source_row": 90,
+   "id": "DHS-2306",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:07:26-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 91,
+   "id": "DHS-4",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:07:39-08:00"
+  },
+  {
+   "source_row": 108,
+   "id": "DHS-2711",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:08:16-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 146,
+   "id": "DHS-2577",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:12:35-08:00"
+  },
+  {
+   "source_row": 147,
+   "id": "DHS-2666",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:12:51-08:00"
+  },
+  {
+   "source_row": 151,
+   "id": "DHS-2511",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:12:56-08:00"
+  },
+  {
+   "source_row": 158,
+   "id": "DHS-2425",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:13:05-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 220,
+   "id": "DHS-130",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:13:28-08:00"
+  },
+  {
+   "source_row": 231,
+   "id": "DHS-16",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:13:55-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 232,
+   "id": "DHS-2385",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:14:19-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 233,
+   "id": "DHS-2598",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:07-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 241,
+   "id": "DHS-2626",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:11-08:00"
+  },
+  {
+   "source_row": 566,
+   "id": "DOE-481",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:20-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 575,
+   "id": "DOE-697",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:26-08:00"
+  },
+  {
+   "source_row": 633,
+   "id": "DOE-677",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:29-08:00"
+  },
+  {
+   "source_row": 634,
+   "id": "DOE-683",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:43-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 662,
+   "id": "DOE-535",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:15:51-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 829,
+   "id": "DOI-0002",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:16:05-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 839,
+   "id": "DOI-0014",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:16:22-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 856,
+   "id": "DOI-0180",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:18:20-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 871,
+   "id": "DOI-0243",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:18:32-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 872,
+   "id": "DOI-0242",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:18:42-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1052,
+   "id": "DOJ-0001",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:19:13-08:00"
+  },
+  {
+   "source_row": 1054,
+   "id": "DOJ-0003",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:19:20-08:00"
+  },
+  {
+   "source_row": 1057,
+   "id": "DOJ-0006",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:19:28-08:00"
+  },
+  {
+   "source_row": 1065,
+   "id": "DOJ-0015",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:19:39-08:00"
+  },
+  {
+   "source_row": 1066,
+   "id": "DOJ-0016",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:20:57-08:00"
+  },
+  {
+   "source_row": 1071,
+   "id": "DOJ-0021",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:21:17-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 1080,
+   "id": "DOJ-0033",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:21:30-08:00"
+  },
+  {
+   "source_row": 1086,
+   "id": "DOJ-0039",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:21:37-08:00"
+  },
+  {
+   "source_row": 1115,
+   "id": "DOJ-0048",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:21:47-08:00"
+  },
+  {
+   "source_row": 1153,
+   "id": "DOJ-0296",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:21:56-08:00"
+  },
+  {
+   "source_row": 1182,
+   "id": "DOJ-0295",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 1209,
+   "id": "DOJ-0123",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:22:15-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1213,
+   "id": "DOJ-0127",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:22:23-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1224,
+   "id": "DOJ-0138",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:23:24-08:00"
+  },
+  {
+   "source_row": 1234,
+   "id": "DOJ-0263",
+   "rubric_version": "v1.0",
+   "decision": "unsure",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:23:40-08:00"
+  },
+  {
+   "source_row": 1238,
+   "id": "DOJ-0273",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:23:46-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1244,
+   "id": "DOJ-0280",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:23:59-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 1257,
+   "id": "DOJ-0143",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:07-08:00"
+  },
+  {
+   "source_row": 1305,
+   "id": "DOJ-0193",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:11-08:00"
+  },
+  {
+   "source_row": 1310,
+   "id": "DOJ-0198",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:20-08:00"
+  },
+  {
+   "source_row": 1311,
+   "id": "DOJ-0199",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:24-08:00"
+  },
+  {
+   "source_row": 1343,
+   "id": "DOJ-0225",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:30-08:00"
+  },
+  {
+   "source_row": 1370,
+   "id": "DOL-29",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:24:53-08:00"
+  },
+  {
+   "source_row": 1400,
+   "id": "DOL-22",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:25:03-08:00"
+  },
+  {
+   "source_row": 1405,
+   "id": "DOL-13",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:26:35-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1555,
+   "id": "35",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:26:46-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1588,
+   "id": "FDIC – 15",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:28:21-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1610,
+   "id": "FDIC – 52",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:28:38-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1615,
+   "id": "FDIC – 55",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:29:21-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1649,
+   "id": "FRB-0003",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:29:28-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1670,
+   "id": "FRB-0034",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:29:49-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 1684,
+   "id": "FRB-0013",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:29:57-08:00"
+  },
+  {
+   "source_row": 1694,
+   "id": "FTC-0011",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:30:06-08:00"
+  },
+  {
+   "source_row": 1707,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:30:18-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1754,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:30:44-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1803,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:31:08-08:00"
+  },
+  {
+   "source_row": 1808,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:32:51-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1854,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:33:02-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1877,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:34:16-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 1893,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:35:49-08:00"
+  },
+  {
+   "source_row": 1898,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:36:20-08:00"
+  },
+  {
+   "source_row": 1971,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:36:35-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1986,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:36:53-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 1987,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:39:00-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1988,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:40:09-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1991,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:40:22-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 1992,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:40:53-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 1993,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:43:58-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 1994,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:44:15-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2001,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:44:32-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2002,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:44:47-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2004,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "unsure",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:47:24-08:00"
+  },
+  {
+   "source_row": 2011,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T4"
+  },
+  {
+   "source_row": 2014,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:49:00-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2028,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:49:20-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2029,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:50:03-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2081,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:50:31-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2102,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:50:48-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2106,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:50:59-08:00"
+  },
+  {
+   "source_row": 2143,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:51:27-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2212,
+   "id": "NARA - 0005",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:53:35-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2237,
+   "id": "NASA-26",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:54:00-08:00"
+  },
+  {
+   "source_row": 2681,
+   "id": "38",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:54:16-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2686,
+   "id": "NTSB-0004",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:54:36-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2745,
+   "id": "SEC-33",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:54:42-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2786,
+   "id": "SEC-40",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:54:57-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2798,
+   "id": "SEC-68",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:55:10-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2801,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:55:23-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2811,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:55:38-08:00"
+  },
+  {
+   "source_row": 2820,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:55:51-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2824,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:56:20-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2836,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "unsure",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:56:54-08:00"
+  },
+  {
+   "source_row": 2850,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:57:14-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2868,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:58:32-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2869,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "unsure",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:58:54-08:00"
+  },
+  {
+   "source_row": 2873,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:59:03-08:00"
+  },
+  {
+   "source_row": 2875,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:59:08-08:00"
+  },
+  {
+   "source_row": 2879,
+   "id": "",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:59:14-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2910,
+   "id": "REQ-2025-02100",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:59:20-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 2935,
+   "id": "TREAS-17",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T22:59:35-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 2941,
+   "id": "TREAS-94",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T4"
+  },
+  {
+   "source_row": 2942,
+   "id": "TREAS-98",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:00:41-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 2970,
+   "id": "TREAS-IRS-64",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:02:37-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3088,
+   "id": "USDA-048",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T4"
+  },
+  {
+   "source_row": 3092,
+   "id": "USDA-057",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:03:12-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3122,
+   "id": "USDA-033",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:03:23-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3180,
+   "id": "USDA-138",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:03:34-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3206,
+   "id": "USDA-164",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:03:44-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3246,
+   "id": "VA-24-1938",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:05:14-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3294,
+   "id": "VA-25-6479",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:05:45-08:00"
+  },
+  {
+   "source_row": 3299,
+   "id": "VA-24-2430",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:05:55-08:00"
+  },
+  {
+   "source_row": 3306,
+   "id": "VA-25-1676",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:06:01-08:00"
+  },
+  {
+   "source_row": 3309,
+   "id": "VA-25-967",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3341,
+   "id": "VA-24-4804",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:07:18-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3344,
+   "id": "VA-24-4722",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-14T00:50:00-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3345,
+   "id": "VA-24-4763",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:10:11-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3347,
+   "id": "VA-24-2545",
+   "rubric_version": "v1.0",
+   "decision": "unsure",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:10:45-08:00"
+  },
+  {
+   "source_row": 3350,
+   "id": "VA-25-733",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:11:17-08:00"
+  },
+  {
+   "source_row": 3435,
+   "id": "VA-24-421",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:13:32-08:00",
+   "tier": "T3"
+  },
+  {
+   "source_row": 3436,
+   "id": "VA-25-2831",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:14:02-08:00",
+   "tier": "T2"
+  },
+  {
+   "source_row": 3451,
+   "id": "VA-24-1803",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:14:40-08:00"
+  },
+  {
+   "source_row": 3474,
+   "id": "VA-24-4238",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:14:49-08:00"
+  },
+  {
+   "source_row": 3480,
+   "id": "VA-24-4566",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:14:55-08:00"
+  },
+  {
+   "source_row": 3528,
+   "id": "VA-24-1323",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:15:11-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3529,
+   "id": "VA-24-200",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:15:20-08:00"
+  },
+  {
+   "source_row": 3532,
+   "id": "VA-24-2426",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:15:33-08:00"
+  },
+  {
+   "source_row": 3541,
+   "id": "VA-24-3738",
+   "rubric_version": "v1.0",
+   "decision": "include",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:15:47-08:00",
+   "tier": "T1"
+  },
+  {
+   "source_row": 3546,
+   "id": "VA-24-5628",
+   "rubric_version": "v1.0",
+   "decision": "exclude",
+   "rules": [],
+   "note": "",
+   "updated": "2026-12-13T23:16:10-08:00"
+  }
+ ]
+}
