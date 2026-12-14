@@ -1,0 +1,51 @@
+{
+  "frozen_at": "2026-12-13 19:45 PST",
+  "source": "revised from data-package v1.0 keywords.json",
+  "matching": "Python re, case-insensitive; use_case_name, problem_solved and system_outputs joined with a space",
+  "strong": {
+    "OCR": "\\bOCR\\b",
+    "optical character recognition": "optical character recognition",
+    "intelligent character recognition": "intelligent character recognition",
+    "text recognition": "text recognition",
+    "handwriting/handwritten": "handwrit",
+    "intelligent document processing": "intelligent document processing",
+    "IDP": "\\bIDP\\b",
+    "document processing": "document processing",
+    "document understanding": "document understanding",
+    "document classification": "documents? classif",
+    "document extraction": "document extraction",
+    "text extraction": "text extraction",
+    "extract-from-document": "extract\\w*\\b.{0,40}\\bfrom\\b.{0,20}\\b(documents?|forms?|pdfs?|scans?|paper)\\b",
+    "form(s) processing": "\\bforms? processing",
+    "scanned": "\\bscanned\\b",
+    "digitiz*": "digiti[sz]",
+    "paper-based": "paper[- ]based|\\bpaper (forms?|documents?|records|files|applications?)\\b",
+    "key-value": "key[- ]value",
+    "table extraction": "table extraction",
+    "redaction": "\\bredact",
+    "PII detection": "PII (detection|identification|screening)|(detect|identif|flag|screen)\\w*\\b.{0,30}\\bPII\\b",
+    "VLM": "\\bVLMs?\\b",
+    "vision language model": "vision[- ]language models?",
+    "NER": "\\bNER\\b",
+    "named entity recognition": "named entity recognition",
+    "PDF": "\\bpdfs?\\b",
+    "scanned PDF": "scanned pdfs?",
+    "information extraction": "information extraction",
+    "data extraction": "data extraction"
+  },
+  "weak": {
+    "records": "\\brecords\\b"
+  },
+  "document_noun": "\\b(documents?|forms?|pdfs?|paper|letters?|correspondence|submissions?|applications? (packages?|forms?)|case files?|files)\\b",
+  "exclusion_triggers": {
+    "chatbot/assistant": "chat ?bot|virtual assistant|virtual agent|conversational",
+    "code assistant": "code (assist|generation|completion)|coding assist|github copilot",
+    "speech/audio": "\\bspeech\\b|\\baudio\\b|\\bvoice\\b",
+    "image/video non-document": "satellite|aerial|imagery|\\bvideo|camera|x-ray|radiograph|mammogra|\\bCT\\b|\\bMRI\\b|facial|face recognition|lidar|drone|wildlife|body scan",
+    "general-purpose LLM/productivity": "chatgpt|\\bgemini\\b|copilot|workplace productivity|enterprise (generative|genai|llm)",
+    "image/video non-document (v2 additions)": "license plate|plate reader|pathology|on-person|dispensing",
+    "general-purpose LLM (v2 additions)": "co-pilot",
+    "acronym collision (Office of Civil Rights)": "office of civil rights",
+    "network/security traffic": "network traffic|secure access service edge|compromise email|phishing"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "input": "source/inventory.csv",
+  "input_sha256": "a62721202ca4b110ce3c53ffdb688d05ad27a35971a7afda4f1179b2493e31d0",
+  "input_rows": 3611,
+  "steps": [
+    {
+      "type": "exclude",
+      "column": "development_stage",
+      "values": [
+        "Retired"
+      ],
+      "removed": 314,
+      "remaining": 3297
+    },
+    {
+      "type": "exclude",
+      "column": "development_stage",
+      "values": [
+        "Pre-deployment"
+      ],
+      "removed": 1479,
+      "remaining": 1818
+    },
+    {
+      "type": "exclude",
+      "column": "development_stage",
+      "values": [
+        ""
+      ],
+      "removed": 338,
+      "remaining": 1480
+    },
+    {
+      "type": "keywords",
+      "file": "filter/keywords.json",
+      "fields": [
+        "use_case_name",
+        "problem_solved",
+        "system_outputs"
+      ],
+      "keywords_sha256": "d3fecb098dc257e8f4180a63f3c104947166fa01908af34081d4de758186c24a",
+      "keywords_frozen_at": "2026-12-13 19:45 PST",
+      "keywords_source": "revised from data-package v1.0 keywords.json",
+      "counts": {
+        "R1": 109,
+        "R2": 17,
+        "R3": 7,
+        "R4a": 31,
+        "R4b": 4,
+        "not_matched": 1312
+      },
+      "excluded_keyword_matches": [
+        {
+          "source_row": 44,
+          "rule": "R4b",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": [
+            "image/video non-document"
+          ]
+        },
+        {
+          "source_row": 155,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 224,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 230,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 469,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 506,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 509,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 606,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 669,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1069,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1077,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1078,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1134,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1246,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1372,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1375,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1406,
+          "rule": "R4b",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": [
+            "speech/audio"
+          ]
+        },
+        {
+          "source_row": 1560,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1587,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1833,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1882,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1922,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 1967,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2068,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2070,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2187,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2208,
+          "rule": "R4b",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": [
+            "general-purpose LLM/productivity"
+          ]
+        },
+        {
+          "source_row": 2209,
+          "rule": "R4b",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": [
+            "chatbot/assistant"
+          ]
+        },
+        {
+          "source_row": 2211,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2213,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2922,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 2960,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 3295,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 3535,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        },
+        {
+          "source_row": 3551,
+          "rule": "R4a",
+          "matched_weak": [
+            "records"
+          ],
+          "exclusion_triggers": []
+        }
+      ],
+      "removed": 1347,
+      "remaining": 133
+    }
+  ],
+  "output": "source/Filtered Tools - inventory.csv",
+  "output_sha256": "d0cf19506b5ea0c2fd16c663371c2a578c8038aa300d50fab5ea9bcaa49d01d2",
+  "output_rows": 133,
+  "provenance": {
+    "command": "python3 filter/filter_inventory.py",
+    "run_utc": "2026-12-14T04:56:03Z",
+    "python": "3.13.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+    "settings_file": "filter/filter_config.json",
+    "settings_sha256": "f3680610bbbd6fec962e7b7d72a5a4bf4730fabcd528ae0926b43dbfb1d45309",
+    "packages": {},
+    "keywords_sha256": "d3fecb098dc257e8f4180a63f3c104947166fa01908af34081d4de758186c24a",
+    "input_sha256_expected": "a62721202ca4b110ce3c53ffdb688d05ad27a35971a7afda4f1179b2493e31d0",
+    "miss_check": {
+      "sample_size": null,
+      "seed": null
+    }
+  }
+}
